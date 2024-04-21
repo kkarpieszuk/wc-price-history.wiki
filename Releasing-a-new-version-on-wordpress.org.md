@@ -40,6 +40,10 @@ function prepare_wc_price_history_for_release() {
 # Steps
 
 ## everything you have merged into `develop` branch
+## Update pot file
+```
+wp i18n make-pot . languages/wc-price-history.pot
+```
 ## `plugin.php` has updated version number in a header
 ## `readme.txt` has correct `Stable tag`
 ## `readme.txt` has updated `Tested up to`
