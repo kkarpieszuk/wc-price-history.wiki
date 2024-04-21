@@ -60,4 +60,18 @@ In other terminal in other directory run:
 svn co https://plugins.svn.wordpress.org/wc-price-history
 ```
 go to cloned directory, get `trunk` directory and move to some sites' `plugins` directory and test if plugin works.
-
+## tag new version
+Go back to previous directory and run:
+```
+svn cp trunk/ tags/{x.x.x}
+```
+and run:
+```
+svn ci -m "Tagging 2.0.0"
+```
+## Download zip and test it on some site
+## Do the release on GH
+- create it from develop as new tag
+- copy changelog as release description
+- upload downloaded zip
+## Visit forum and inform everyone waiting for the release about it
