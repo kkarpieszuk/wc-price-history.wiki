@@ -50,4 +50,14 @@ function prepare_wc_price_history_for_release() {
 ## run `wc_price_update_svn_trunk`
 ## check if you have a new files with `svn status | grep ?`
 ## add each new file with `svn add {path}`
-##
+## push changes to the svn 
+```
+svn ci -m "Pushing x.x.x to the trunk"
+```
+## check the trunk
+In other terminal in other directory run:
+```
+svn co https://plugins.svn.wordpress.org/wc-price-history
+```
+go to cloned directory, get `trunk` directory and move to some sites' `plugins` directory and test if plugin works.
+
