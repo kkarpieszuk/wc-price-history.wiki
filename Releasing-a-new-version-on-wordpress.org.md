@@ -75,3 +75,5 @@ svn ci -m "Tagging 2.0.0"
 - copy changelog as release description
 - upload downloaded zip
 ## Visit forum and inform everyone waiting for the release about it
+## Update translations
+https://translate.wordpress.org/projects/wp-plugins/wc-price-history/
