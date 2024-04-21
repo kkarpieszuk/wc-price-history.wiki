@@ -46,3 +46,8 @@ function prepare_wc_price_history_for_release() {
 ## `readme.txt` has updated Changelog section
 ## `readme.txt` has updated FAQ section and description
 ## `README.md` has optionally updated content
+## go to directory where `wc-price-history-svn` is
+## run `wc_price_update_svn_trunk`
+## check if you have a new files with `svn status | grep ?`
+## add each new file with `svn add {path}`
+##
