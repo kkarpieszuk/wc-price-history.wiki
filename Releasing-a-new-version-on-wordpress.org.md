@@ -1,0 +1,48 @@
+# Prerequisites
+
+## You have those scripts in your `.bashrc`
+
+```
+function wc_price_update_svn_trunk() {
+    cd ~/tmp
+    rm -rfv wc-price-history
+    git clone git@github.com:kkarpieszuk/wc-price-history.git
+    cd wc-price-history
+    prepare_wc_price_history_for_release
+    rm -rfv ../wc-price-history-svn/wc-price-history/trunk/*
+    cp --recursive -v . ../wc-price-history-svn/wc-price-history/trunk/
+    cd ../wc-price-history-svn/wc-price-history/
+    svn status
+    echo "nie zapomnij recznie dodac nowych plikow do sledzonych!"
+}
+
+function prepare_wc_price_history_for_release() {
+    rm -rf vendor/
+    rm -rf node_modules/
+    composer install --no-dev
+    rm -rf tests/
+    rm -rf .git
+    rm -rf .gitignore 
+    rm -rf .github/
+    rm -rf .husky/
+    rm -rf composer.*
+    rm -rf package*  
+    rm -rf php*
+    rm -rf .phpunit.result.cache 
+    rm -rf README.md 
+    rm -rf screenshot-1.png
+
+}
+```
+
+## You have `wc-price-history-svn` directory where you have the whole svn copy (it has `wc-price-history` and `trunk`, `tags` inside)
+
+# Steps
+
+## everything you have merged into `develop` branch
+## `plugin.php` has updated version number in a header
+## `readme.txt` has correct `Stable tag`
+## `readme.txt` has updated `Tested up to`
+## `readme.txt` has updated Changelog section
+## `readme.txt` has updated FAQ section and description
+## `README.md` has optionally updated content
