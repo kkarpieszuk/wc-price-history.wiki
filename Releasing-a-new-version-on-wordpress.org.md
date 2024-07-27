@@ -45,6 +45,7 @@ function prepare_wc_price_history_for_release() {
 wp i18n make-pot . languages/wc-price-history.pot
 ```
 ## `plugin.php` has updated version number in a header
+## All `{VERSION}` tags in code are replaced with real version number
 ## `readme.txt` has correct `Stable tag`
 ## `readme.txt` has updated `Tested up to`
 ## `readme.txt` has updated Changelog section
