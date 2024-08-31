@@ -17,6 +17,7 @@ function wc_price_update_svn_trunk() {
 }
 
 function prepare_wc_price_history_for_release() {
+    wp i18n make-pot . languages/wc-price-history.pot
     rm -rf vendor/
     rm -rf node_modules/
     composer install --no-dev
@@ -40,10 +41,6 @@ function prepare_wc_price_history_for_release() {
 # Steps
 
 ## everything you have merged into `develop` branch
-## Update pot file
-```
-wp i18n make-pot . languages/wc-price-history.pot
-```
 ## `plugin.php` has updated version number in a header
 ## All `{VERSION}` tags in code are replaced with real version number
 ## `readme.txt` has correct `Stable tag`
