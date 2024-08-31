@@ -34,6 +34,38 @@ function prepare_wc_price_history_for_release() {
     rm -rf screenshot-1.png
 
 }
+
+function replace_version_number() {
+  # Check if version number is provided
+  if [ -z "$1" ]; then
+    echo "Usage: replace_version_number <version_number>"
+    return 1
+  fi
+
+  VERSION=$1
+
+  # Function to traverse directories and replace {VERSION} with the real version number
+  traverse_and_replace() {
+    for file in "$1"/*; do
+      if [ -d "$file" ]; then
+        # Skip /vendor and /node_modules directories
+        if [[ "$file" == */vendor ]] || [[ "$file" == */node_modules ]]; then
+          continue
+        fi
+        # Recursively traverse directories
+        traverse_and_replace "$file"
+      elif [ -f "$file" ]; then
+        # Replace {VERSION} with the real version number in files
+        sed -i "s/{VERSION}/$VERSION/g" "$file"
+      fi
+    done
+  }
+
+  # Start traversal from the current working directory
+  traverse_and_replace "."
+
+  echo "Replaced {VERSION} with $VERSION in all files."
+}
 ```
 
 ## You have `wc-price-history-svn` directory where you have the whole svn copy (it has `wc-price-history` and `trunk`, `tags` inside)
@@ -43,6 +75,10 @@ function prepare_wc_price_history_for_release() {
 ## everything you have merged into `develop` branch
 ## `plugin.php` has updated version number in a header
 ## All `{VERSION}` tags in code are replaced with real version number
+Run from the main plugin directory:
+```
+replace_version_number 2.1
+```
 ## `readme.txt` has correct `Stable tag`
 ## `readme.txt` has updated `Tested up to`
 ## `readme.txt` has updated Changelog section
