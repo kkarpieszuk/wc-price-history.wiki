@@ -73,13 +73,13 @@ function replace_version_number() {
 # Steps
 
 ## everything you have merged into `develop` branch
-## `plugin.php` has updated version number in a header
-## `plugin.php` has updated version number in constant `WC_PRICE_HISTORY_VERSION`
 ## All `{VERSION}` tags in code are replaced with real version number
 Run from the main plugin directory:
 ```
 replace_version_number 2.1
 ```
+## `plugin.php` has updated version number in a header
+## `plugin.php` has updated version number in constant `WC_PRICE_HISTORY_VERSION`
 ## `readme.txt` has correct `Stable tag`
 ## `readme.txt` has updated `Tested up to`
 ## `readme.txt` has updated Changelog section
