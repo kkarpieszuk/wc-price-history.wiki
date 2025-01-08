@@ -27,6 +27,7 @@ function prepare_wc_price_history_for_release() {
     rm -rf .gitignore 
     rm -rf .github/
     rm -rf .husky/
+    rm -rf .scripts/
     rm -rf composer.*
     rm -rf package*  
     rm -rf php*
