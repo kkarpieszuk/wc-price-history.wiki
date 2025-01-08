@@ -9,6 +9,7 @@ function wc_price_update_svn_trunk() {
     git clone git@github.com:kkarpieszuk/wc-price-history.git
     cd wc-price-history
     prepare_wc_price_history_for_release
+    replace_version_number
     rm -rfv ../wc-price-history-svn/wc-price-history/trunk/*
     cp --recursive -v . ../wc-price-history-svn/wc-price-history/trunk/
     cd ../wc-price-history-svn/wc-price-history/
