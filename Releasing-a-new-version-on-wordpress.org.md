@@ -75,10 +75,6 @@ function replace_version_number() {
 # Steps
 
 ## everything you have merged into `develop` branch
-```
-git clone git@github.com:kkarpieszuk/wc-price-history.git
-git checkout develop
-```
 ## prepare
 Run:
 ```
