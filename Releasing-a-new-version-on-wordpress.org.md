@@ -91,6 +91,10 @@ wc_price_update_svn_trunk
 ## go to directory where `wc-price-history-svn` is
 ## run `wc_price_update_svn_trunk`
 ## check if you have a new files with `svn status | grep ?`
+## check if you have deleted files and delete them from svn:
+```
+svn status | grep '^!' | awk '{print $2}' | xargs svn delete --force
+```
 ## add each new file with `svn add {path}`
 ## push changes to the svn 
 ```
