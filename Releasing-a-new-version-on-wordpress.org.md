@@ -89,7 +89,6 @@ wc_price_update_svn_trunk
 ## `readme.txt` has updated FAQ section and description
 ## `README.md` has optionally updated content
 ## go to directory where `wc-price-history-svn` is
-## run `wc_price_update_svn_trunk`
 ## check if you have a new files with `svn status | grep ?`
 ## check if you have deleted files and delete them from svn:
 ```
