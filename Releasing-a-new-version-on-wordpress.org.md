@@ -45,7 +45,10 @@ function prepare_wc_price_history_for_release() {
 ## everything you have merged into `develop` branch
 ## Update version number in develop branch
 - go to readme.txt and update stable tag to the one you are going to release
-- run `./.scripts/replace-version.sh`
+- run 
+```
+./.scripts/replace-version.sh
+```
 - it should replace all `{VERSION}` with the version from readme.txt
 - commit the change
 ## prepare
