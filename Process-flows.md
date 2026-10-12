@@ -1,5 +1,7 @@
 # Schematy przepływów procesów (Process flows)
 
+> Wygenerowane zgodnie z kodem na `develop` w commicie [`93e5b3c`](https://github.com/kkarpieszuk/wc-price-history/commit/93e5b3cc070e34cc8f9a15db92b2cc952f0d7118).
+
 Dokumentacja **wszystkich głównych przepływów procesów** w darmowej wtyczce [WC Price History](https://github.com/kkarpieszuk/wc-price-history).
 
 Źródło: kod w `app/PriorPrice/` (stan na gałąź `develop`). Diagramy w Mermaid. Terminy techniczne (Omnibus, hooks, REST) pozostawione po angielsku.
